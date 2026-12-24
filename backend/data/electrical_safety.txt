@@ -1,0 +1,9 @@
+Electrical Safety
+
+Symptoms: smoke, burning smell, sparks, frequently tripping breakers, warm control panel.
+
+Common causes: loose connections, overload, short circuit, damaged insulation, water near equipment.
+
+Checks: do not touch damaged or wet equipment. Switch off the supply, apply lockout and tagout, and confirm there is no voltage with a tester before working. Only qualified electricians may open panels.
+
+When to escalate: for smoke, fire or electric shock, raise the alarm and call emergency services. Never use water on an electrical fire.

@@ -1,0 +1,12 @@
+Motor Overheating
+
+Symptoms: motor body too hot to touch, burning smell, frequent tripping.
+
+Common causes: blocked cooling vents, overload, faulty bearings, low voltage.
+
+Checks: switch off and isolate power first. Clean the vents. Check that the
+cooling fan turns freely. Measure the current and compare it with the
+nameplate rating.
+
+When to escalate: if there is smoke or the motor trips again after cleaning,
+stop using it and call an electrician.

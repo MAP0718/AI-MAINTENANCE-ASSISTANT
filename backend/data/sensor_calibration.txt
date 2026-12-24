@@ -1,0 +1,9 @@
+Sensor Calibration
+
+Symptoms: readings that jump randomly, drift slowly, stay stuck on one value or show nothing.
+
+Common causes: loose or damaged cable, electrical interference, dirt or moisture on the sensor, sensor out of calibration, failed sensor.
+
+Checks: isolate power before touching wiring. Inspect the cable and connectors. Clean the sensor as the manual advises. Compare the reading with a trusted reference instrument, and recalibrate if they differ beyond the allowed tolerance.
+
+When to escalate: if the reading is still wrong after calibration, replace the sensor. If it is a safety sensor, stop the machine until it is fixed.

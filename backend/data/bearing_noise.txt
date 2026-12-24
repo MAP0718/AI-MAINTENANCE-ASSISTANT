@@ -1,0 +1,9 @@
+Bearing Noise
+
+Symptoms: grinding, squealing or clicking sound, vibration, bearing housing hot to touch.
+
+Common causes: lack of lubrication, dirt or water inside, misalignment, worn or damaged bearing.
+
+Checks: switch off and isolate power first. Turn the shaft by hand and feel for roughness or play. Check the grease type and quantity against the manufacturer's manual. Check the shaft alignment and tighten loose mounting bolts.
+
+When to escalate: if the grinding continues after lubrication, or the shaft has play or is stuck, stop using the machine and get the bearing replaced by a technician.
