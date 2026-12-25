@@ -4,9 +4,16 @@ from app.triage.service import classify
 from app.database import init_db, save_complaint,get_complaints
 from app.rag.services import ask
 from app.rag.schemas import QuestionIn
+from fastapi.middleware.cors import CORSMiddleware
+from dotenv import load_dotenv
+import os
 
 app = FastAPI()
 init_db()
+FRONTEND_URL=os.getenv("FRONTEND_URL")
+
+app.add_middleware(CORSMiddleware, allow_origins=[FRONTEND_URL],
+                   allow_methods=["*"], allow_headers=["*"])
 
 @app.get("/health")
 def health():
