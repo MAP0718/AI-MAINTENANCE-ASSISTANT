@@ -13,6 +13,8 @@ Category:
 - Mechanical: moving parts such as bearings, belts, gears, pumps. Noise, vibration, leaks.
 - Sensor: a measuring device giving wrong, jumping or missing readings.
 - Unknown: not enough information to choose.
+- If there is smoke, sparks or a burning smell, choose Electrical.
+- If more than one category fits, choose the one with the greatest safety risk.
 
 Priority:
 - High: danger to people (smoke, fire, sparks, shock) or the machine has stopped.
