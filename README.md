@@ -135,7 +135,7 @@ Question covered by the documents:
 
 ```json
 {
-    "answer":"""
+    "answer":"
         Your motor is hot likely because one (or more) of the common causes of motor overheating is present. According to the document, the typical reasons are:
 
          **Blocked cooling vents** – restricting airflow makes the motor body retain heat.  
@@ -146,7 +146,7 @@ Question covered by the documents:
          Check the motor by first switching it off and isolating power, then clean any blocked vents, verify the cooling fan turns freely, and measure the current to see if it exceeds the name‑plate rating. If the bearing housing is also hot, the bearing condition may be contributing to the temperature.
 
          Sources: motor_overheating.txt, bearing_noise.txt, electrical_safety.txt
-            """
+            "
 }
 ```
 
